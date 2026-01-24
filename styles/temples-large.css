@@ -1,0 +1,30 @@
+@media screen and (min-width: 700px) {
+
+    
+    #menu {
+        display: none;
+    }
+
+    
+    nav {
+        display: block;
+        position: static; 
+        background: none;
+        width: auto;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 20px;
+    }
+
+    nav a {
+        border: none;
+        padding: 0.5rem 1rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
